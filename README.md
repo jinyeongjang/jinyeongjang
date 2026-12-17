@@ -6,10 +6,6 @@
 - **SKT ALEPH 1기** 기업 현장 중심 보안 & 네트워크 인프라 트랙 (13주 과정 100% 출석 수료)
 - **OZ Coding School** Frontend 3기 수료
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2026-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://skt-aleph-jinyeongjang-myblog.vercel.app)
-[![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@jinyeong0448/posts)
-[![GitHub](https://img.shields.io/badge/GitHub-jinyeongjang-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jinyeongjang)
-
 ---
 
 ## 💡 Core Focus
