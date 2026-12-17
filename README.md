@@ -1,72 +1,76 @@
-# 안녕하세요, 장진영입니다 👋
+# 장진영 (Jinyeong Jang)
 
-> **웹 프론트엔드로 시작해 백엔드·네트워크·보안 인프라까지 다루는 개발자**  
-> *"막히는 문제는 원리부터 파고들어 끝까지 해결합니다."*
+**Web Full-Stack Developer · Frontend · Backend · Security & Cloud Infra**
 
-- **SKT ALEPH 1기** 기업 현장 중심 보안 & 네트워크 인프라 트랙 (13주 과정 100% 출석 수료)
-- **OZ Coding School** Frontend 3기 수료
+> 웹 프론트엔드로 시작해 백엔드 API, 데이터베이스 설계, 클라우드 배포와 보안 인프라까지 직접 구축·운영해 온 개발자입니다.  
+> 실제 사업자 서비스의 납품·장기 유지보수부터 ERP 마이그레이션 및 보안 취약점 조치까지, **원리를 파고들어 끝까지 해결합니다.**
 
----
-
-## 💡 Core Focus
-
-- **Frontend & Interactive UI**  
-  React 18/19, Next.js 16, TypeScript, Tailwind CSS 기반의 프로덕션 웹앱 설계. SVG 도면 애니메이션, `requestAnimationFrame` 인터랙션, WAI-ARIA 접근성, PWA 오프라인 대응까지 사용자 경험을 세밀하게 구현합니다.
-- **Backend, Auth & Data Isolation**  
-  Supabase(PostgreSQL · RLS · Edge Functions), Node.js, Flask를 활용해 JWT/PBKDF2·PKCE 인증, 멀티테넌트 데이터 격리, AI API 서버 프록시 및 Rate Limiting을 구축합니다.
-- **Security & Cloud Infrastructure**  
-  WebAuthn 패스키, CSP·보안 헤더(`_headers`), Path Traversal·IDOR·XSS(DOMPurify) 방어 등 보안 감사를 수행하고, AWS(EC2·S3·CloudFront·Route53), Cloudflare(Pages·Workers), Azure VM(Nginx·Gunicorn), GitHub Actions로 배포를 자동화합니다.
+- **Portfolio**: https://skt-aleph-jinyeongjang-myblog.vercel.app
+- **Tech Blog**: https://velog.io/@jinyeong0448/posts
 
 ---
 
-## 🛠 Tech Stack
+## 📌 Summary for Recruiters
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-**Backend & Database**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Infra, Security & AI**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+- **실무 납품 · 운영 경험**: `ERP 개발 프로젝트-Katie English`, `이레페이`, `한국LM시스템`, `기산산업` 등 실제 사업자 요청 서비스를 기획부터 개발·배포·유지보수까지 수행
+- **성능 · DB 구조 개선**: Notion DB → `Supabase(PostgreSQL)` 마이그레이션, `Google Sheets API`·API 병렬 조회 및 캐시 최적화로 실제 운영 환경 응답 속도 개선
+- **보안 · 인프라 역량**: JWT·PBKDF2·PKCE 인증, RLS 데이터 격리, 11건의 웹 보안 취약점 조치, `AWS(S3·CloudFront·EC2)` · `Cloudflare(Pages·Workers)` · `Azure VM(Nginx·Gunicorn)` · `GitHub Actions` CI/CD 운영
+- **교육 · 전공 기반**: **부산디지털대학교** 컴퓨터공학과·사회복지빅데이터 이중전공 (`3.97/4.5`) | **SKT ALEPH 1기** 보안·네트워크 인프라 트랙 (13주 100% 출석 수료) | **OZ Coding School** Frontend 3기
 
 ---
 
-## 🚀 Featured Projects
+## 🛠 Technical Skills
 
-| 기간 | 프로젝트 | 핵심 내용 및 기술 |
-| :--- | :--- | :--- |
-| `2026.12` | [**한국LM시스템**](https://korealm-in.pages.dev/) | 직선 운동 기술 센터 홈페이지 · 인터랙티브 레일 히어로, LM가이드·리니어부쉬 형번·치수표 탐색, 다중 품목·형번 견적 문의 빌더 (`React 18`, `TypeScript`, `Cloudflare Pages`) |
-| `2026.12` | [**기산산업**](https://kissan-in.wlsdud4222.workers.dev/) | 가스켓·유압호스·고무 맞춤제작 기업 홈페이지 · SVG 가스켓 도면 재단 애니메이션, 3개 제품군 탭, 제작 절차·보유 설비 안내 (`React 18`, `TypeScript`, `Cloudflare Workers`) |
-| `2026.06 ~ 2026.12` | [**ERP 개발 프로젝트-Katie English 학원 관리 시스템**](https://katie-english.vercel.app) | 영어 학원 운영·학습 통합 ERP 웹앱 · 학생·강의·출결·리포트·학부모 알림장, 소리영어 발음 채점·게임 6종, 보안 감사 11건 조치 (`React 19`, `Supabase`, `Gemini API`, `Vercel`) |
-| `2026.10 ~ 2026.12` | [**포도리더스-말씀과 믿음으로 연결하다**](https://word-together.vercel.app) | 교회 공동체 설교 노트·일정·가족장 보고서 · 90초 PKCE 초대 로그인, AI 문장 교정, Edge Function 기반 권한 격리 (`Next.js 16`, `Supabase`, `PWA`) |
-| `2026.10 ~ 2026.11` | [**SENTRA 사내망 다계층 접근통제**](https://github.com/mingming-01/sentra) | 기업 내부망 경계 통제·권한 승인·감사 로그 팀 캡스톤 · 5단계 권한 판정, AI 비서, Syslog 수신기, Azure CI/CD (`React 19`, `Flask`, `Azure VM`, `Nginx`) |
-| `2026.10` | [**보안 Agent 「쉴더스진」**](https://choi-bujang-secret-vault-jinyeong.vercel.app) | 엔드포인트 접속 판정·XDR 경보·CVE/GHSA 패키지 취약점 스캔·Windows 설치 패키지 (`Node.js`, `Supabase`, `Inno Setup`) |
-| `2024.12 ~ 2026.10` | [**이레페이 (Irehpay)**](https://www.irehpay.com/) | POS·키오스크·결제 단말기 사업자 홈페이지 · Notion API 고객지원, CSP 적용, AWS S3·CloudFront·GitHub Actions 배포 (`React 18`, `AWS`) |
-| `2025.01 ~ 진행 중` | [**포도리더스 다이닝 / 포도리더스**](https://podoreaders2025.vercel.app/) | 모임 장소 추천 및 말씀 미니게임 PWA (`Next.js`, `Supabase`, `Google OAuth`) |
-| `2024.06 ~ 2024.10` | [**밥피엔스**](https://babpiens2024.vercel.app/) · [**영화 검색 웹앱**](https://mini-project-01-seven.vercel.app/) | 맞춤형 메뉴 추천 서비스 & TMDB 영화 검색 웹앱 (`React`, `AWS`, `Firebase`) |
+| 영역 | 보유 기술 및 실무 활용 |
+| :--- | :--- |
+| **Frontend** | `React 18/19`, `Next.js 16`, `TypeScript`, `Tailwind CSS`, `Vite`, `Framer Motion`, `PWA` |
+| **Backend & DB** | `Node.js`, `Python (Flask)`, `Supabase (PostgreSQL · RLS · Edge Functions)`, `SQLite`, `REST API` |
+| **Cloud & DevOps** | `AWS (S3 · CloudFront · Route53 · EC2)`, `Cloudflare (Pages · Workers)`, `Vercel`, `Azure VM (Nginx · Gunicorn)`, `GitHub Actions` |
+| **Security & AI** | `JWT · PBKDF2 · PKCE · WebAuthn`, `CSP · 보안 헤더`, `XSS(DOMPurify) · Path Traversal · IDOR 방어`, `Gemini API` |
+
+---
+
+## 🏢 사업자 요청 · 실무 프로젝트
+> *외주 의뢰(또는 보안/계약) 사유로 소스 코드는 비공개 처리되어 있습니다.*
+
+| 기간 | 프로젝트 | 핵심 역할 및 성과 | 기술 스택 |
+| :--- | :--- | :--- | :--- |
+| `2026.12` | [**한국LM시스템**](https://korealm-in.pages.dev/) | 부산 사상 직선운동 부품 기업 홈페이지 구축 · 레일 인터랙션, 형번·치수표 탐색, `<dialog>` 재확인 모달 기반 견적 빌더 | `React 18`, `TypeScript`, `Cloudflare Pages` |
+| `2026.12` | [**기산산업**](https://kissan-in.wlsdud4222.workers.dev/) | 부산 강서 가스켓·유압호스 기업 홈페이지 구축 · SVG 도면 재단 애니메이션, 3개 제품군 탭, 제작 절차·설비 안내 | `React 18`, `TypeScript`, `Cloudflare Workers` |
+| `2026.06 ~ 2026.12` | [**ERP 개발 프로젝트-Katie English 학원 관리 시스템**](https://katie-english.vercel.app) | 학원 운영·학습 통합 ERP 단독 구축 · Notion→PostgreSQL 마이그레이션, 병렬 조회 최적화, 보안 감사 11건 조치 | `React 19`, `Supabase`, `Gemini API`, `Vercel` |
+| `2024.12 ~ 2026.10` | [**이레페이 (Irehpay)**](https://www.irehpay.com/) | POS·키오스크 사업자 홈페이지 장기 유지보수 · Notion API(UUID 검증), CSP 적용, AWS S3·CloudFront 무중단 배포 | `React 18`, `AWS`, `GitHub Actions` |
+
+---
+
+## 🚀 팀 · 개인 주요 프로젝트
+
+| 기간 | 프로젝트 | 핵심 역할 및 성과 | 기술 스택 |
+| :--- | :--- | :--- | :--- |
+| `2026.10 ~ 2026.12` | [**포도리더스-말씀과 믿음으로 연결하다**](https://word-together.vercel.app) | 공동체 설교 노트·일정·가족장 보고서 · 90초 PKCE 로그인, Google Sheets API 병렬·프리워밍 최적화, Edge Function 권한 격리 | `Next.js 16`, `Supabase`, `PWA` |
+| `2026.10 ~ 2026.11` | [**SENTRA 사내망 다계층 접근통제**](https://github.com/mingming-01/sentra) | 사내망 경계 통제·권한 승인·감사 로그 팀 캡스톤 · 5단계 권한 판정, Syslog 수신기, DB 백업·복원, Azure CI/CD | `React 19`, `Flask`, `Azure VM`, `Nginx` |
+| `2026.10` | [**보안 Agent 「쉴더스진」**](https://choi-bujang-secret-vault-jinyeong.vercel.app) | 엔드포인트 접속 판정·XDR 경보·CVE/GHSA 취약점 스캔 및 Windows 설치 패키지 구축 | `Node.js`, `Supabase`, `Inno Setup` |
+| `2025.01 ~ 진행 중` | [**포도리더스 다이닝 / 포도리더스**](https://podoreaders2025.vercel.app/) | 모임 장소 추천 및 말씀 미니게임 PWA | `Next.js`, `Supabase`, `Google OAuth` |
+| `2024.06 ~ 2024.10` | [**밥피엔스**](https://babpiens2024.vercel.app/) · [**영화 검색 웹앱**](https://mini-project-01-seven.vercel.app/) | 프론트엔드 팀장(비동기 목업 배포 협업, AWS 배포) · TMDB 영화 검색 웹앱 | `React`, `AWS`, `Firebase` |
+
+---
+
+## 🔧 Problem Solving (트러블슈팅 사례)
+
+- **DB 마이그레이션 & 로딩 최적화 (`Katie English ERP`)**  
+  Notion DB 조회 지연과 오래된 캐시로 인한 반영 지연 문제를 해결하기 위해 `Supabase(PostgreSQL)` 스키마로 마이그레이션하고, 불필요한 API 캐시를 제거해 병렬 조회 후 즉시 반영되도록 개선했습니다.
+- **웹 보안 취약점 진단 및 조치 (`Katie English` · `이레페이`)**  
+  URL `?page=` 쿼리 파라미터를 통한 Notion Page ID 주입 위험을 32자리 16진수 정규식(`notionValidator.ts`)으로 차단하고, JWT 서버 검증·Rate Limiter·Path Traversal 차단·CSP 보안 헤더·의존성 취약 패키지 정리를 완료했습니다.
+- **API 병렬·프리워밍 최적화 & 권한 격리 (`포도리더스-말씀과 믿음으로 연결하다`)**  
+  가족장 보고서 로딩 지연을 `Data Cache`와 `Google Sheets API` 병렬·프리워밍 최적화로 개선하고, 매핑된 공동체만 보고서에 접근할 수 있도록 서버 권한 검증을 강화했습니다.
+- **권한 정책 충돌 해결 & 감사 이력 보존 (`SENTRA`)**  
+  부서·개인·기간제 정책 충돌을 `개인 거부 > 기간제 > 개인 허용 > 부서 > 기본 거부` 5단계 우선순위로 고정해 퇴사·삭제 시에도 감사 이력을 보존하도록 설계했습니다.
 
 ---
 
 <details>
-<summary><strong>📚 SKT ALEPH 1기 주요 프로젝트 & 학습 아카이브 (클릭하여 펼치기)</strong></summary>
+<summary><strong>📚 SKT ALEPH 1기 프로젝트 & 학습 아카이브 (클릭하여 펼치기)</strong></summary>
 
-- [**포트폴리오 · 계속 새로 쓰는 장치**](https://skt-aleph-jinyeongjang-myblog.vercel.app) — 무로그인 공개 포트폴리오, WebAuthn 패스키 금고, 결정론적 자동 갱신 장치 (`React 19`, `Python 3`, `Node.js`)
+- [**포트폴리오 · 계속 새로 쓰는 장치**](https://skt-aleph-jinyeongjang-myblog.vercel.app) — 무로그인 공개 포트폴리오, WebAuthn 패스키 금고(`rp.id` 동적 바인딩), 결정론적 자동 갱신 장치 (`React 19`, `Python 3`, `Node.js`)
 - [**연구 논문 & TopologyHeal Studio**](https://skt-aleph-jinyeong-research-paper-a.vercel.app) — 다중 에이전트 협업 토폴로지 200회 실증 논문 및 자가 치유 시뮬레이터
 - [**플랜두씨 다이어리 (Plan-Do-See)**](https://skt-aleph-jinyeong-plans-diary.vercel.app) — PBKDF2-SHA256·JWT 인증 및 PostgreSQL RLS 멀티테넌트 격리 다이어리
 - [**나를 말하는 에이전트 (Ritual Agent)**](https://skt-aleph-jinyeong-myritual-agent.vercel.app) — 30일 리추얼 기록 기반 강점 발굴 에이전트 웹앱
