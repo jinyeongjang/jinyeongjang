@@ -57,7 +57,7 @@
 | :--- | :--- | :--- |
 | `2026.12` | [**한국LM시스템**](https://korealm-in.pages.dev/) | 직선 운동 기술 센터 홈페이지 · 인터랙티브 레일 히어로, LM가이드·리니어부쉬 형번·치수표 탐색, 다중 품목·형번 견적 문의 빌더 (`React 18`, `TypeScript`, `Cloudflare Pages`) |
 | `2026.12` | [**기산산업**](https://kissan-in.wlsdud4222.workers.dev/) | 가스켓·유압호스·고무 맞춤제작 기업 홈페이지 · SVG 가스켓 도면 재단 애니메이션, 3개 제품군 탭, 제작 절차·보유 설비 안내 (`React 18`, `TypeScript`, `Cloudflare Workers`) |
-| `2026.06 ~ 2026.12` | [**Katie English 학원 관리 시스템**](https://katie-english.vercel.app) | 학원 운영·학습 통합 웹앱 · 학생·강의·출결·리포트·학부모 알림장, 소리영어 발음 채점·게임 6종, 보안 감사 11건 조치 (`React 19`, `Supabase`, `Gemini API`, `Vercel`) |
+| `2026.06 ~ 2026.12` | [**ERP 개발**](https://katie-english.vercel.app) | 영어 학원 운영·학습 통합 ERP 웹앱 · 학생·강의·출결·리포트·학부모 알림장, 소리영어 발음 채점·게임 6종, 보안 감사 11건 조치 (`React 19`, `Supabase`, `Gemini API`, `Vercel`) |
 | `2026.10 ~ 2026.12` | [**말씀 사이 (Word Together)**](https://word-together.vercel.app) | 교회 공동체 설교 노트·일정·가족장 보고서 · 90초 PKCE 초대 로그인, AI 문장 교정, Edge Function 기반 권한 격리 (`Next.js 16`, `Supabase`, `PWA`) |
 | `2026.10 ~ 2026.11` | [**SENTRA 사내망 다계층 접근통제**](https://github.com/mingming-01/sentra) | 기업 내부망 경계 통제·권한 승인·감사 로그 팀 캡스톤 · 5단계 권한 판정, AI 비서, Syslog 수신기, Azure CI/CD (`React 19`, `Flask`, `Azure VM`, `Nginx`) |
 | `2026.10` | [**보안 Agent 「쉴더스진」**](https://choi-bujang-secret-vault-jinyeong.vercel.app) | 엔드포인트 접속 판정·XDR 경보·CVE/GHSA 패키지 취약점 스캔·Windows 설치 패키지 (`Node.js`, `Supabase`, `Inno Setup`) |
