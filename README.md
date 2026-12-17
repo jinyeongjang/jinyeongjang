@@ -14,7 +14,7 @@
 
 - **실무 납품 · 운영 경험**: `ERP 개발 프로젝트-Katie English`, `이레페이`, `한국LM시스템`, `기산산업` 등 실제 사업자 요청 서비스를 기획부터 개발·배포·유지보수까지 수행
 - **성능 · DB 구조 개선**: Notion DB → `Supabase(PostgreSQL)` 마이그레이션, `Google Sheets API`·API 병렬 조회 및 캐시 최적화로 실제 운영 환경 응답 속도 개선
-- **보안 · 인프라 역량**: JWT·PBKDF2·PKCE 인증, RLS 데이터 격리, 11건의 웹 보안 취약점 조치, `AWS(S3·CloudFront·EC2)` · `Cloudflare(Pages·Workers)` · `Azure VM(Nginx·Gunicorn)` · `GitHub Actions` CI/CD 운영
+- **보안 · 인프라 · AI 활용**: JWT·PBKDF2·PKCE 인증, RLS 데이터 격리, 11건의 웹 보안 취약점 조치, `AWS` · `Cloudflare` · `Azure VM` · `GitHub Actions` CI/CD 운영 및 `Gemini API` 서버 프록시·`Antigravity`·`Claude` 기반 개발 생산성·품질 검증 체계화
 - **교육 · 전공 기반**: **부산디지털대학교** 컴퓨터공학과·사회복지빅데이터 이중전공 (`3.97/4.5`) | **SKT ALEPH 1기** 보안·네트워크 인프라 트랙 (13주 100% 출석 수료) | **OZ Coding School** Frontend 3기
 
 ---
