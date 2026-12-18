@@ -5,8 +5,8 @@
 > 웹 프론트엔드로 시작해 백엔드 API, 데이터베이스 설계, 클라우드 배포와 보안 인프라까지 직접 구축·운영해 온 개발자입니다.  
 > 실제 사업자 서비스의 납품·장기 유지보수부터 ERP 마이그레이션 및 보안 취약점 조치까지, **원리를 파고들어 끝까지 해결합니다.**
 
-- **Portfolio**: https://skt-aleph-jinyeongjang-myblog.vercel.app
-- **Tech Blog**: https://velog.io/@jinyeong0448/posts
+- **Portfolio**: https://jinyeongjangintroduce-2026-delta.vercel.app/
+- **Tech Blog**: https://skt-aleph-jinyeongblog.vercel.app/
 
 ---
 
