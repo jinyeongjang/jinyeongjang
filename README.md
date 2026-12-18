@@ -46,7 +46,7 @@
 
 | 기간 | 프로젝트 | 핵심 역할 및 성과 | 기술 스택 |
 | :--- | :--- | :--- | :--- |
-| `2026.10 ~ 2026.12` | [**포도리더스-말씀과 믿음으로 연결하다**](https://word-together.vercel.app) | 공동체 설교 노트·일정·가족장 보고서 · 90초 PKCE 로그인, Google Sheets API 병렬·프리워밍 최적화, Edge Function 권한 격리 | `Next.js 16`, `Supabase`, `PWA` |
+| `2026.10 ~ 2026.12` | [**포도리더스-말씀과 믿음으로 연결하다**](https://podoreaders.vercel.app/) | 공동체 설교 노트·일정·가족장 보고서 · 90초 PKCE 로그인, Google Sheets API 병렬·프리워밍 최적화, Edge Function 권한 격리 | `Next.js 16`, `Supabase`, `PWA` |
 | `2026.10 ~ 2026.11` | [**SENTRA 사내망 다계층 접근통제**](https://github.com/mingming-01/sentra) | 사내망 경계 통제·권한 승인·감사 로그 팀 캡스톤 · 5단계 권한 판정, Syslog 수신기, DB 백업·복원, Azure CI/CD | `React 19`, `Flask`, `Azure VM`, `Nginx` |
 | `2026.10` | [**보안 Agent 「쉴더스진」**](https://choi-bujang-secret-vault-jinyeong.vercel.app) | 엔드포인트 접속 판정·XDR 경보·CVE/GHSA 취약점 스캔 및 Windows 설치 패키지 구축 | `Node.js`, `Supabase`, `Inno Setup` |
 | `2025.01 ~ 진행 중` | [**포도리더스 다이닝 / 포도리더스**](https://podoreaders2025.vercel.app/) | 모임 장소 추천 및 말씀 미니게임 PWA | `Next.js`, `Supabase`, `Google OAuth` |
